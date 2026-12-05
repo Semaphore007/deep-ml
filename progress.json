@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T12:00:08.929Z",
+  "generated_at": "2026-12-05T12:01:32.731Z",
   "items": {
     "problem:1": {
       "kind": "problem",
@@ -37,6 +37,19 @@
       "path": "problems/0003-reshape-matrix",
       "first_solved_at": "2026-12-05T12:00:02.438Z",
       "last_pushed_at": "2026-12-05T12:00:02.438Z",
+      "language": "python",
+      "lines": 14
+    },
+    "problem:5": {
+      "kind": "problem",
+      "id": "5",
+      "title": "Scalar Multiplication of a Matrix",
+      "difficulty": "easy",
+      "category": "Linear Algebra",
+      "url": "https://www.deep-ml.com/problems/5",
+      "path": "problems/0005-scalar-multiplication-of-a-matrix",
+      "first_solved_at": "2026-12-05T12:01:26.294Z",
+      "last_pushed_at": "2026-12-05T12:01:26.294Z",
       "language": "python",
       "lines": 14
     }

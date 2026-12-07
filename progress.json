@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T06:35:16.186Z",
+  "generated_at": "2026-12-07T06:36:58.179Z",
   "items": {
     "problem:1": {
       "kind": "problem",
@@ -102,6 +102,19 @@
       "path": "problems/0011-solve-linear-equations-using-jacobi-method",
       "first_solved_at": "2026-12-07T06:34:35.254Z",
       "last_pushed_at": "2026-12-07T06:35:09.354Z",
+      "language": "python",
+      "lines": 28
+    },
+    "problem:15": {
+      "kind": "problem",
+      "id": "15",
+      "title": "Linear Regression Using Gradient Descent",
+      "difficulty": "easy",
+      "category": "Machine Learning",
+      "url": "https://www.deep-ml.com/problems/15",
+      "path": "problems/0015-linear-regression-using-gradient-descent",
+      "first_solved_at": "2026-12-07T06:36:51.430Z",
+      "last_pushed_at": "2026-12-07T06:36:51.430Z",
       "language": "python",
       "lines": 28
     }

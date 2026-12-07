@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T06:34:42.005Z",
+  "generated_at": "2026-12-07T06:35:16.186Z",
   "items": {
     "problem:1": {
       "kind": "problem",
@@ -101,7 +101,7 @@
       "url": "https://www.deep-ml.com/problems/11",
       "path": "problems/0011-solve-linear-equations-using-jacobi-method",
       "first_solved_at": "2026-12-07T06:34:35.254Z",
-      "last_pushed_at": "2026-12-07T06:34:35.254Z",
+      "last_pushed_at": "2026-12-07T06:35:09.354Z",
       "language": "python",
       "lines": 28
     }

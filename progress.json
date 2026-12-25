@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T16:26:19.070Z",
+  "generated_at": "2026-12-25T16:27:12.661Z",
   "items": {
     "problem:1": {
       "kind": "problem",
@@ -585,6 +585,19 @@
       "last_pushed_at": "2026-12-25T16:26:08.915Z",
       "language": "python",
       "lines": 40
+    },
+    "problem:51": {
+      "kind": "problem",
+      "id": "51",
+      "title": "Optimal String Alignment Distance",
+      "difficulty": "medium",
+      "category": "NLP",
+      "url": "https://www.deep-ml.com/problems/51",
+      "path": "problems/0051-optimal-string-alignment-distance",
+      "first_solved_at": "2026-12-25T16:27:02.478Z",
+      "last_pushed_at": "2026-12-25T16:27:02.478Z",
+      "language": "python",
+      "lines": 27
     }
   }
 }

@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**56** solved · 56 problems · 0 labs · 0 math · 0 intuition
+**57** solved · 57 problems · 0 labs · 0 math · 0 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -51,6 +51,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Scalar Multiplication of a Matrix](https://www.deep-ml.com/problems/5) | easy | 2026-12-05 | [solution](problems/0005-scalar-multiplication-of-a-matrix) |
 | [Single Neuron](https://www.deep-ml.com/problems/24) | easy | 2026-12-09 | [solution](problems/0024-single-neuron) |
 | [Softmax Activation Function Implementation ](https://www.deep-ml.com/problems/23) | easy | 2026-12-09 | [solution](problems/0023-softmax-activation-function-implementation) |
+| [The Post-Training Reward of openpilot 1.0: Score Each Step Against the Forecast Made 0.6 s Earlier](https://www.deep-ml.com/problems/2929) | easy | 2026-12-31 | [solution](problems/2929-the-post-training-reward-of-openpilot-1-0-score-each-step-against-the-forecast-made-0-6-s-earlier) |
 | [Transpose of a Matrix](https://www.deep-ml.com/problems/2) | easy | 2026-12-04 | [solution](problems/0002-transpose-of-a-matrix) |
 | [Calculate Eigenvalues of a Matrix](https://www.deep-ml.com/problems/6) | medium | 2026-12-10 | [solution](problems/0006-calculate-eigenvalues-of-a-matrix) |
 | [Create Composite Hypervector for a Dataset Row](https://www.deep-ml.com/problems/74) | medium | 2026-12-29 | [solution](problems/0074-create-composite-hypervector-for-a-dataset-row) |

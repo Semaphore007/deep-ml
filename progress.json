@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T07:06:55.705Z",
+  "generated_at": "2026-12-31T07:08:14.532Z",
   "items": {
     "problem:1": {
       "kind": "problem",
@@ -741,6 +741,19 @@
       "last_pushed_at": "2026-12-31T07:06:43.216Z",
       "language": "python",
       "lines": 40
+    },
+    "problem:2933": {
+      "kind": "problem",
+      "id": "2933",
+      "title": "Scoring Closed-Loop Drives: Pass Rate, Lateral MAE, Resets per Segment and the Reset-Adjusted Lateral Error",
+      "difficulty": "easy",
+      "category": "Machine Learning",
+      "url": "https://www.deep-ml.com/problems/2933",
+      "path": "problems/2933-scoring-closed-loop-drives-pass-rate-lateral-mae-resets-per-segment-and-the-reset-adjusted-lateral-error",
+      "first_solved_at": "2026-12-31T07:08:01.859Z",
+      "last_pushed_at": "2026-12-31T07:08:01.859Z",
+      "language": "python",
+      "lines": 53
     }
   }
 }

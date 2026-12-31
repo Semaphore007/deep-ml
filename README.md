@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**57** solved · 57 problems · 0 labs · 0 math · 0 intuition
+**58** solved · 58 problems · 0 labs · 0 math · 0 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -49,6 +49,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Poisson Distribution Probability Calculator](https://www.deep-ml.com/problems/81) | easy | 2026-12-24 | [solution](problems/0081-poisson-distribution-probability-calculator) |
 | [Reshape Matrix](https://www.deep-ml.com/problems/3) | easy | 2026-12-05 | [solution](problems/0003-reshape-matrix) |
 | [Scalar Multiplication of a Matrix](https://www.deep-ml.com/problems/5) | easy | 2026-12-05 | [solution](problems/0005-scalar-multiplication-of-a-matrix) |
+| [Scoring Closed-Loop Drives: Pass Rate, Lateral MAE, Resets per Segment and the Reset-Adjusted Lateral Error](https://www.deep-ml.com/problems/2933) | easy | 2026-12-31 | [solution](problems/2933-scoring-closed-loop-drives-pass-rate-lateral-mae-resets-per-segment-and-the-reset-adjusted-lateral-error) |
 | [Single Neuron](https://www.deep-ml.com/problems/24) | easy | 2026-12-09 | [solution](problems/0024-single-neuron) |
 | [Softmax Activation Function Implementation ](https://www.deep-ml.com/problems/23) | easy | 2026-12-09 | [solution](problems/0023-softmax-activation-function-implementation) |
 | [The Post-Training Reward of openpilot 1.0: Score Each Step Against the Forecast Made 0.6 s Earlier](https://www.deep-ml.com/problems/2929) | easy | 2026-12-31 | [solution](problems/2929-the-post-training-reward-of-openpilot-1-0-score-each-step-against-the-forecast-made-0-6-s-earlier) |

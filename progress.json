@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T20:17:04.594Z",
+  "generated_at": "2027-01-01T20:17:51.543Z",
   "items": {
     "problem:1": {
       "kind": "problem",
@@ -793,6 +793,19 @@
       "last_pushed_at": "2027-01-01T20:16:51.613Z",
       "language": "python",
       "lines": 32
+    },
+    "problem:3049": {
+      "kind": "problem",
+      "id": "3049",
+      "title": "Look Up, Then Concatenate: Engram's Memory Vector and What a Collision Costs",
+      "difficulty": "easy",
+      "category": "Deep Learning",
+      "url": "https://www.deep-ml.com/problems/3049",
+      "path": "problems/3049-look-up-then-concatenate-engram-s-memory-vector-and-what-a-collision-costs",
+      "first_solved_at": "2027-01-01T20:17:38.415Z",
+      "last_pushed_at": "2027-01-01T20:17:38.415Z",
+      "language": "python",
+      "lines": 30
     }
   }
 }

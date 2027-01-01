@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T08:08:08.306Z",
+  "generated_at": "2027-01-01T20:17:04.594Z",
   "items": {
     "problem:1": {
       "kind": "problem",
@@ -780,6 +780,19 @@
       "last_pushed_at": "2027-01-01T08:07:56.291Z",
       "language": "python",
       "lines": 54
+    },
+    "problem:3058": {
+      "kind": "problem",
+      "id": "3058",
+      "title": "Effective Depth: The Soft Alignment Index Between the Layers of Two Models",
+      "difficulty": "easy",
+      "category": "Deep Learning",
+      "url": "https://www.deep-ml.com/problems/3058",
+      "path": "problems/3058-effective-depth-the-soft-alignment-index-between-the-layers-of-two-models",
+      "first_solved_at": "2027-01-01T20:16:51.613Z",
+      "last_pushed_at": "2027-01-01T20:16:51.613Z",
+      "language": "python",
+      "lines": 32
     }
   }
 }
